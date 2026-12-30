@@ -1,0 +1,14 @@
+{
+  "name": "Meovv assignment wireframes",
+  "id": "1197348201256000123",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}
