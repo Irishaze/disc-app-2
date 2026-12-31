@@ -17,3 +17,9 @@ nav { margin-top: auto; }
 nav > *, .filters button { flex: 1; border: 0; border-radius: 24px; background: transparent; color: #403148; padding: 12px 2px; text-align: center; text-decoration: none; font-size: 13px; }
 nav [aria-current=page] { background: #512884; color: white; }
 :focus-visible { outline: 3px solid #532482; outline-offset: 2px; }
+.filters button { background: #f4edf6; padding: 8px 2px; }
+.filters [aria-pressed=true] { background: #cab3e6; }
+.search { display: grid; gap: 4px; font-size: 13px; margin-top: 12px; }
+.search input { padding: 8px; border: 1px solid #8d759e; border-radius: 10px; }
+aside { font-size: 12px; color: #46384c; margin-top: 10px; }
+aside button { margin-left: 8px; }
