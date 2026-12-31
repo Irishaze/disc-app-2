@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f4f5; color: #302139; font: 16px/1.45 system-ui, sans-serif; }
+main { width: min(100%, 390px); min-height: 100svh; margin: auto; padding: 48px 16px 28px; display: flex; flex-direction: column;
+  background: radial-gradient(ellipse at 0 0, #a79eb5, transparent 38%), radial-gradient(ellipse at 95% 24%, #f3dfd3, transparent 45%), radial-gradient(ellipse at 0 95%, #a1a28b, transparent 26%), linear-gradient(145deg,#c2b4c1,#e1c9c1 51%,#b995aa); }
+header b { font: italic bold 25px Georgia,serif; color: #57298b; }
+h1 { font-size: 38px; letter-spacing: -.045em; line-height: 1.15; margin: 8px 0 14px; }
+.grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 30px 8px; margin: 28px 0; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+.portrait { display: block; position: relative; padding: 0; width: 100%; border: 0; border-radius: 16px; overflow: hidden; background: #d9cbd6; }
+.portrait img { width: 100%; aspect-ratio: 124/136; object-fit: cover; display: block; }
+.heart { position: absolute; right: 6px; bottom: 6px; color: white; background: #542981; border-radius: 50%; padding: 2px 7px; }
+.profile h2 { font-size: 14px; margin: 6px 0 2px; overflow-wrap: anywhere; }
+.profile p { font-size: 12px; color: #524653; margin: 0; overflow-wrap: anywhere; }
+nav, .filters { display: flex; padding: 6px; border: 1px solid #fff9; border-radius: 32px; background: #ffffffe0; gap: 3px; }
+nav { margin-top: auto; }
+nav > *, .filters button { flex: 1; border: 0; border-radius: 24px; background: transparent; color: #403148; padding: 12px 2px; text-align: center; text-decoration: none; font-size: 13px; }
+nav [aria-current=page] { background: #512884; color: white; }
+:focus-visible { outline: 3px solid #532482; outline-offset: 2px; }
